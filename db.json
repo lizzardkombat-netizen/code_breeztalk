@@ -1,0 +1,155 @@
+{
+  "users": {
+    "baggari": {
+      "name": "Baggarih",
+      "username": "baggari",
+      "password": "a320480f534776bddb5cdb54b1e93d210a3c7d199e80a23c1b2178497b184c76",
+      "keys": {
+        "private": "69551d0ab377c72a6f6398044c5ba2",
+        "public": "4ce762f404a4a3ce0126672e5d8fe15b"
+      },
+      "bio": "Привет, я в BreezTalk!",
+      "photo": "/uploads/1779352114068.jpg",
+      "rating": 0,
+      "followers": [],
+      "following": [],
+      "isBlocked": false,
+      "isVerified": false,
+      "strikes": 0,
+      "pinned": [],
+      "privacy": "follows",
+      "reactions": {},
+      "deletedMessages": []
+    },
+    "owner": {
+      "name": "owner",
+      "username": "owner",
+      "password": "a320480f534776bddb5cdb54b1e93d210a3c7d199e80a23c1b2178497b184c76",
+      "keys": {
+        "private": "42f8cbb42b00e216d72a9a75d9be9b",
+        "public": "6e1a5d179f0b2830ecf00a27fab2feaa"
+      },
+      "bio": "Привет, я в BreezTalk!",
+      "photo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzAwNzdmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjUwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmIj5CPC90ZXh0Pjwvc3ZnPg==",
+      "rating": 0,
+      "followers": [],
+      "following": [],
+      "isBlocked": false,
+      "isVerified": false,
+      "strikes": 0,
+      "pinned": [],
+      "privacy": "all",
+      "reactions": {},
+      "deletedMessages": []
+    }
+  },
+  "posts": [],
+  "chats": [
+    {
+      "u1": "owner",
+      "u2": "baggari",
+      "msgs": [
+        {
+          "sender": "owner",
+          "text": "8idqmgiw:FwEX",
+          "file": null,
+          "msgType": "text",
+          "time": 1779309745046,
+          "read": true,
+          "reactions": {
+            "👍": [
+              "baggari"
+            ],
+            "❤️": [
+              "baggari"
+            ]
+          }
+        },
+        {
+          "sender": "baggari",
+          "text": "(Сообщение удалено)",
+          "file": null,
+          "msgType": "text",
+          "time": 1779310336278,
+          "read": true,
+          "deleted": true
+        },
+        {
+          "sender": "baggari",
+          "text": "",
+          "file": "/uploads/1779347300027.jpg",
+          "msgType": "media",
+          "time": 1779347300040,
+          "read": false
+        }
+      ],
+      "pinnedMsg": null
+    }
+  ],
+  "rooms": {
+    "buzzamix": {
+      "type": "channel",
+      "isPrivate": false,
+      "name": "ыыы",
+      "desc": "",
+      "photo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzAwNzdmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjUwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmIj5CPC90ZXh0Pjwvc3ZnPg==",
+      "admin": "baggari",
+      "members": [
+        "baggari"
+      ],
+      "msgs": [
+        {
+          "sender": "baggari",
+          "text": "3nhizxsz:0ZrQjdGa",
+          "file": null,
+          "msgType": "text",
+          "time": 1779347288079,
+          "readers": [
+            "baggari"
+          ],
+          "reactions": {
+            "❤️": [
+              "baggari"
+            ]
+          }
+        }
+      ],
+      "isVerified": false,
+      "isBlocked": false,
+      "pinnedMsg": 0
+    },
+    "breeztalk": {
+      "type": "group",
+      "isPrivate": false,
+      "name": "ыы",
+      "desc": "",
+      "photo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzAwNzdmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjUwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSIjZmZmIj5CPC90ZXh0Pjwvc3ZnPg==",
+      "admin": "baggari",
+      "members": [
+        "baggari"
+      ],
+      "msgs": [],
+      "isVerified": false,
+      "isBlocked": false
+    }
+  },
+  "forbiddenPosts": [],
+  "subscriptions": {
+    "baggari": {
+      "endpoint": "https://fcm.googleapis.com/fcm/send/eD8pafht9kM:APA91bGaPmTNGq3CaIJmoh6GIjVyl5Sia3pLObodw3IKiMIph_aCg7Jb2zb9VKQ__oq_Sevk6TWxYBR7D2SBd8UCCdFcQo053R5BymPLjqTbhEy3daLuq8qP2nvOv1c-jnd4RHDx_B-J",
+      "expirationTime": null,
+      "keys": {
+        "p256dh": "BMECYo5UToWPLAttJxNgujNkKSDHgQZMAQ1MPoQiKVe_Qi5eur3mJGL5UVTtiF2pO6bX-ZShqGrc-rek6uuviag",
+        "auth": "KQdQs8EgMP5AOeu7uPOrvA"
+      }
+    },
+    "owner": {
+      "endpoint": "https://fcm.googleapis.com/fcm/send/dnMWkm2DrHI:APA91bG8bknCzEIXFkznBLsXE3eibY5bGsT2tWzB1wiiUWq03U_i1BsLCG_xZnhk5hqEl0Kt6ZxYSPOCigHBwLGkby2ErhFlnqsUj5JeY1ThzHV8fAQCwI2O9eKlDGF37E4tETV-PPVC",
+      "expirationTime": null,
+      "keys": {
+        "p256dh": "BNexMcmRqBlZoKunz6VprVn94qMgB3jbLZ31lbDAof3TqT03MRpO7VJRHlVmwy5xJ9Ku9q196i3ote4wCDdUmU8",
+        "auth": "h5RJ_-kyamHFgPs_b1KW3w"
+      }
+    }
+  }
+}
